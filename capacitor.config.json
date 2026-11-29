@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.choturunner",
+  "appName": "Chotu Runner",
+  "webDir": "out",
+  "server": { "androidScheme": "https" }
+}
