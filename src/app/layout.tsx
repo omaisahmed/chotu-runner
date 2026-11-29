@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -25,6 +26,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       {/* suppressHydrationWarning: browser extensions inject attributes into <body> before hydration */}
       <body className="h-full" suppressHydrationWarning>
         {children}
+        <SpeedInsights />
       </body>
     </html>
   );
